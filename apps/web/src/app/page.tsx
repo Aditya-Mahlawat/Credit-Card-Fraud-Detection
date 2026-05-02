@@ -1,7 +1,7 @@
 "use client"
 import { useState, useEffect, useRef } from 'react'
 
-const API = 'http://localhost:8004'
+const API = 'http://localhost:8001'
 
 const defaultTx = {
   amount: 250.0, merchant_cat: 'Retail', merchant_id_hash: 'M_0042', card_id_hash: 'C_1001',
